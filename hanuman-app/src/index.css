@@ -1,0 +1,27 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;1,300&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Ubuntu", sans-serif !important;
+}
+
+/* 
+.card{
+  border: 30px;
+margin: 10px;
+  width: 400px;
+
+} */
+
+
+
+.card-body{
+border: 30px;
+
+
+  background-color: aqua;
+  font-size: 20px;
+
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
