@@ -1,0 +1,1 @@
+ The purpose of React.memo is to optimize performance by preventing unnecessary re-renders of a functional component if its props have not changed. It works like PureComponent but for functional components. Example: const MemoizedComponent = React.memo(MyComponent); This ensures MyComponent re-renders only when its props change.
